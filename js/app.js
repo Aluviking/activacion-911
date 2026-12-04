@@ -236,7 +236,7 @@ function renderAdmin(){
       </header>
 
       <div class="admin__body">
-        <p class="section-title" style="margin-top:26px">Tú también puedes registrar</p>
+        <p class="section-title" style="margin-top:14px">Tú también puedes registrar</p>
         <div class="actions">
           ${actionButton('lager-degustacion', 'degustacion', 'lager', 'Degustación Lager', 'Muestra gratis', remaining, 'sample', true)}
           ${actionButton('lager-venta', 'venta', 'lager', 'Venta Lager', 'Se vendió', remaining, '', true)}
