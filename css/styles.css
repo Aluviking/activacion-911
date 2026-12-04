@@ -83,7 +83,7 @@
   .action .chev{width:34px;height:34px;border-radius:10px 10px 10px 2px;background:var(--red);display:flex;align-items:center;justify-content:center;flex-shrink:0}
   .action.sample .chev{background:var(--red-dark)}
 
-  .feed{list-style:none;margin:0;padding:0 2px 0 0;display:grid;gap:8px;max-height:min(42vh,380px);overflow-y:auto}
+  .feed{list-style:none;margin:0;padding:12px 2px 2px 0;display:grid;gap:8px;max-height:min(42vh,380px);overflow-y:auto}
   .feed li{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:12px 12px 12px 2px;padding:14px 14px 12px;font-size:13px;display:flex;justify-content:space-between;gap:10px;align-items:center;overflow:visible}
   .feed li b{font-weight:600;color:var(--ink)}
   .feed li span{color:var(--muted);font-size:11px;white-space:nowrap}
