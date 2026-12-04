@@ -226,7 +226,6 @@ function renderAdmin(){
   viewEl.innerHTML = `
     <div class="admin">
       <header class="admin__hero">
-        <img class="admin__hero-bg" src="${ASSET_BASE}fire.webp" alt="">
         <div class="admin__topbar">
           <div class="admin__brand"><b>RUBIK</b><i>DEATH</i></div>
           <span class="live-pill"><span class="blip"></span>En vivo</span>
