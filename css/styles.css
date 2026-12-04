@@ -133,15 +133,6 @@
 
   /* ══════════════ PANEL ADMIN ══════════════ */
   .admin{min-height:100vh}
-  .admin__hero{position:relative;padding:16px 20px 20px;text-align:left;overflow:hidden;color:var(--ink);background:var(--paper);border-bottom:1px solid var(--line)}
-  .admin__topbar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
-  .admin__brand{position:relative;display:flex;align-items:center;gap:8px}
-  .admin__brand b{font-weight:800;font-size:16px;letter-spacing:.1em;color:var(--ink)}
-  .admin__brand i{font-style:normal;color:var(--red);font-weight:800;font-size:16px;letter-spacing:.1em}
-  .admin__eyebrow{position:relative;font-size:clamp(11px,2.6vw,13px);font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
-  .admin__title{position:relative;font-size:clamp(32px,8vw,56px);font-weight:800;letter-spacing:-.03em;line-height:.95;text-transform:uppercase;margin-bottom:10px;color:var(--ink)}
-  .admin__title span{color:var(--red)}
-  .admin__sub{position:relative;color:var(--muted);font-size:clamp(13px,2.6vw,15px);max-width:480px;margin:0}
 
   .admin__body{max-width:980px;margin:0 auto;padding:0 20px 60px}
   @media (min-width:1024px){

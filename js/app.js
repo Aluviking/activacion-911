@@ -225,15 +225,18 @@ function renderAdmin(){
 
   viewEl.innerHTML = `
     <div class="admin">
-      <header class="admin__hero">
-        <div class="admin__topbar">
-          <div class="admin__brand"><b>RUBIK</b><i>DEATH</i></div>
+      <div class="photo-hero" style="padding-bottom:0">
+        <img class="photo-hero__bg" src="${ASSET_BASE}smoke.webp" alt="">
+        <div class="photo-hero__in" style="display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap">
+          <div>
+            ${brandBar()}
+            <p class="eyebrow"><span>Admin</span></p>
+            <h1 class="hero-title" style="font-size:clamp(24px,7vw,32px)">Control de <span>inventario</span></h1>
+            <p class="hero-sub">Lo que va quedando de cada caja, en tiempo real.</p>
+          </div>
           <span class="live-pill"><span class="blip"></span>En vivo</span>
         </div>
-        <p class="admin__eyebrow">Activación 911 · Hoy</p>
-        <h1 class="admin__title">Control de <span>inventario</span></h1>
-        <p class="admin__sub">Lo que va quedando de cada caja, en tiempo real.</p>
-      </header>
+      </div>
 
       <div class="admin__body">
         <p class="section-title" style="margin-top:14px">Tú también puedes registrar</p>
