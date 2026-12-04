@@ -93,6 +93,7 @@
   .tag.degustacion{background:rgba(0,0,0,.06);color:var(--muted)}
   .del-btn{background:none;border:0;color:var(--muted-2);cursor:pointer;padding:5px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border-radius:7px}
   .del-btn:hover{color:var(--danger);background:var(--danger-soft)}
+  .lock-badge{color:var(--muted-2);opacity:.5;padding:5px;flex-shrink:0;display:flex;align-items:center;justify-content:center}
 
   .section-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:16px 0 8px}
   .empty{color:var(--muted);font-size:13px;padding:16px;text-align:center;border:1px dashed var(--line);border-radius:var(--shape)}

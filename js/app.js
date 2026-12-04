@@ -70,6 +70,11 @@ function fmtDay(ts){
   return `${DIAS[d.getDay()]} ${d.getDate()}`;
 }
 
+function isToday(ts){
+  const d = new Date(ts), now = new Date();
+  return d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth() && d.getDate() === now.getDate();
+}
+
 function renderTorn(){
   return `<svg class="torn" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
     <path d="M-20 44H1460V14C1300 2 1180 26 1010 16C850 6 700 30 540 18C380 8 230 28 -20 10Z" fill="rgba(255,255,255,.04)"/>
@@ -286,9 +291,15 @@ function renderAdmin(){
                 <span class="tag ${r.tipo}">${r.tipo === 'venta' ? 'Venta' : 'Muestra'}</span>
                 <b style="flex:1">${r.sabor === 'lager' ? 'Lager' : 'Scottish'} · ${escapeHtml(r.promotora)}</b>
                 <span>${fmtTime(r.ts)}</span>
-                <button class="del-btn" data-id="${r.id}" aria-label="Eliminar registro">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0-1 14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2L4 6"/></svg>
-                </button>
+                ${isToday(r.ts) ? `
+                  <button class="del-btn" data-id="${r.id}" aria-label="Eliminar registro">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0-1 14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2L4 6"/></svg>
+                  </button>
+                ` : `
+                  <span class="lock-badge" aria-label="Registro de un día anterior, protegido">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  </span>
+                `}
               </li>
             `).join('')}
           </ul>
